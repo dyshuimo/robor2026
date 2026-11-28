@@ -6,8 +6,8 @@ public final class Constants {
   public static final int PS4_PORT = 0;
   public static final double STICK_DEADBAND = 0.08;
 
-  public static final int[] DRIVE_CAN_IDS = {1, 4, 7, 10};
-  public static final int[] STEER_CAN_IDS = {3, 6, 9, 12};
+  public static final int[] DRIVE_CAN_IDS = {1, 4, 3, 10};
+  public static final int[] STEER_CAN_IDS = {20, 6, 9, 12};
 
   public static final int[] CANCODER_CAN_IDS = {2, 5, 11, 8};
 
